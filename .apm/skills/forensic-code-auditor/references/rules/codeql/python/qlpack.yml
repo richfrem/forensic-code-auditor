@@ -1,5 +1,0 @@
-name: code-logic-auditor/python-queries
-version: 0.2.0
-extractor: python
-dependencies:
-  codeql/python-all: "1.0.7"
