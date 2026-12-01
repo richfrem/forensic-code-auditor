@@ -1,3 +1,0 @@
-date	tool	version	command	result	notes
-2026-10-28	semgrep	1.182.1	semgrep --test references/rules/semgrep	30/30 pass	Candidate/inventory only; getRemoteUser is excluded
-2026-10-28	codeql	2.23.3	python scripts/test_codeql.py	5/5 qltests pass	Python 3.11.14; python-all 1.0.7; javascript-all 2.6.0; extraction counts checked
